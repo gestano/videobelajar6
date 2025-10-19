@@ -18,7 +18,6 @@ CREATE TABLE IF NOT EXISTS courses (
   INDEX idx_category (category)
 );
 
--- contoh seed data (opsional)
 INSERT INTO courses (title, category, excerpt, image, authorName, authorRole, price, rating, reviews) VALUES
 ('React Fundamentals','Teknologi','Pelajari komponen, props, state, dan hooks untuk membangun UI modern.','/images/react-fundamentals.jpg','Dimas Saputra','Frontend Engineer','Rp 250K',4.7,210),
 ('Python for Data Science','Teknologi','Numpy, Pandas, dan visualisasi data untuk analis pemula.','/images/python-data.jpg','Ayu Pratiwi','Data Scientist','Rp 350K',4.8,156);
